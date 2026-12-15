@@ -1,19 +1,19 @@
 <p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:FFA1D0,50:FFA1D0,100:FFA1D0&text=Bianca%20Felipe&fontColor=FFFFFF&fontSize=56&fontAlign=50&fontAlignY=35&animation=twinkling&desc=Formada%20em%20Análise%20e%20Desenvolvimento%20de%20Sistemas%20|%20Estudante%20de%20Engenharia%20da%20Computação&descSize=13&descAlignY=52" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=5BA8E5&section=header&reversal=false&text=Bianca+Felipe+de+Oliveira&textBg=false&fontColor=FFFFFF&fontSize=56&fontAlign=50&fontAlignY=32&animation=twinkling&rotate=0&strokeWidth=0&desc=Formada+em+An%C3%A1lise+e+Desenvolvimento+de+Sistemas+%7C+Estudante+de+Engenharia+da+Computa%C3%A7%C3%A3o&descSize=15&descAlign=50&descAlignY=50" width="100%">
 </p>
 
 <p align="center">
   <a href="mailto:biancafelipedeoliveira@gmail.com" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Email-ebc4d7?style=for-the-badge&logo=gmail&logoColor=ffffff%22" />
+    <img src="https://img.shields.io/badge/Email-2C6FA8?style=for-the-badge&logo=gmail&logoColor=ffffff%22" />
   </a>
    <a href="https://www.linkedin.com/in/bianca-felipe-de-oliveira/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-fccae3?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-D63A3A?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.youtube.com/@BiancaFelipedeOliveira" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Youtube-EEAECA?style=for-the-badge&logo=youtube&logoColor=white" />
+    <img src="https://img.shields.io/badge/Youtube-6B3F2A?style=for-the-badge&logo=youtube&logoColor=white" />
   </a>
     <a href="https://github.com/BiancaFelipeOliveira" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-FFA1D0?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-6FA05A?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
    <!--
@@ -27,10 +27,10 @@
 </p>
  
 <img src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" width="100%" loading="lazy">
-<p>Olá! Meu nome é Bianca e sou uma entusiasta da tecnologia em constante evolução. Com formação em Análise e Desenvolvimento de Sistemas pela Cruzeiro do Sul e atualmente cursando o 3º semestre de Engenharia da Computação pelo ENIAC, sigo aprimorando meu perfil técnico com uma base voltada à resolução de problemas e ao desenvolvimento de sistemas.
+<p>Olá! Meu nome é Bianca e sou uma entusiasta da tecnologia em constante evolução. Com formação em Análise e Desenvolvimento de Sistemas pela Cruzeiro do Sul e atualmente cursando o 4º semestre de Engenharia da Computação pelo ENIAC, sigo aprimorando meu perfil técnico com uma base voltada à resolução de problemas e ao desenvolvimento de sistemas.
 
-Atualmente, estou cursando o módulo de Games Making, onde venho unindo a estrutura da engenharia com a criatividade da computação gráfica. Tenho desenvolvido habilidades práticas em criação de personagens, lógica em C# e domínio de ferramentas como Inkscape, GIMP e Construct 2.
-
+<!--Atualmente, estou cursando o módulo de Games Making, onde venho unindo a estrutura da engenharia com a criatividade da computação gráfica. Tenho desenvolvido habilidades práticas em criação de personagens, lógica em C# e domínio de ferramentas como Inkscape, GIMP e Construct 2.
+-->
 Minha trajetória é marcada pelo interesse em projetos práticos que resolvam problemas reais. Acredito que a tecnologia deve ser uma ferramenta de impacto, o que me levou a desenvolver projetos como:
 
  * **Projeto Colheita:** Um site criado para o projeto de extensão da faculdade, que conecta diretamente produtores rurais a consumidores, fortalecendo a economia local (confira o projeto aqui: [Link do YouTube](https://youtu.be/KM_p-jyhGio?si=3oKTPkFbKirKutV6)).
@@ -93,7 +93,7 @@ Guarulhos, SP — Brasil
     src="https://raw.githubusercontent.com/BiancaFelipeOliveira/BiancaFelipeOliveira/output/pacman-contribution-graph.svg"
   >
 </picture>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=18&pause=1000&color=FFA1D0&center=true&vCenter=true&width=1000&lines=Obrigada+por+visitar+meu+perfil!+" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=18&pause=1000&color=5BA8E5&center=true&vCenter=true&width=1000&lines=Obrigada+por+visitar+meu+perfil!+" alt="Typing SVG" /></a>
 <p>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=147&color=0:FFA1D0,50:FFA1D0,100:FFA1D0&section=footer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=5BA8E5&section=footer&reversal=false&textBg=false&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descAlign=50&descAlignY=50" width="100%">
 </p>
