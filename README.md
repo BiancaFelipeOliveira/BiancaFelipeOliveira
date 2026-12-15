@@ -43,21 +43,25 @@ Estou sempre em busca de novos desafios que me permitam aplicar meu conhecimento
 <h2>Hard Skills</h2>
 <div align="center">
   <h4>Frontend & Design</h4>
-   <img src="https://skillicons.dev/icons?i=html,css,javascript,angular,bootstrap,ts,figma"/>
+   <img src="https://skillicons.dev/icons?i=html,css,javascript,angular,bootstrap,ts,figma" alt="HTML, CSS, JAVASCRIPT, ANGULAR, BOOTSTRAP, TYPESCRIPT AND FIGMA"/>
+
+  <h4>Design Gráfico & Games</h4>
+   <img src="./icons/inkscape.svg" alt="INKSCAPE">
+   <img src="./icons/gimp.svg" alt="GIMP"/>
+   <img src="./icons/construct.svg" alt="CONSTRUCT"/>
 
   <h4>Backend</h4>
-   <img src="https://skillicons.dev/icons?i=cs,py,java"/>
+   <img src="https://skillicons.dev/icons?i=cs,py,java" alt="C#, Pyhton and Java"/>
 
   <h4>Ferramentas</h4>
-   <img src="https://skillicons.dev/icons?i=vscode,androidstudio"/>
+   <img src="https://skillicons.dev/icons?i=vscode,androidstudio" alt="VsCode and Android Studio"/>
   
   <h4>Versionamento</h4>
-   <img src="https://skillicons.dev/icons?i=git,github"/>
+   <img src="https://skillicons.dev/icons?i=git,github" alt="Git and Github"/>
 
   <h4>Bancos de Dados</h4>
-   <img src="https://skillicons.dev/icons?i=postgres"/>
+   <img src="https://skillicons.dev/icons?i=postgres"alt="PostgreSQL"/>
 </div>
-
 <img src="https://github.com/SamirPaulb/SamirPaulb/blob/main/assets/rainbow-superthin.webp" width="100%" loading="lazy">
 
 <h2>Aberta a oportunidades</h2>
